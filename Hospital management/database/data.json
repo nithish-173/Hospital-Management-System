@@ -1,0 +1,158 @@
+{
+    "patients": {
+        "101": {
+            "patient_id": 101,
+            "name": "Ravi",
+            "age": 30,
+            "gender": "Male",
+            "blood_group": "",
+            "contact": "",
+            "email": "",
+            "address": "",
+            "assigned_doctor": "",
+            "status": "Outpatient"
+        },
+        "102": {
+            "patient_id": 102,
+            "name": "Priya",
+            "age": 25,
+            "gender": "Female",
+            "blood_group": "",
+            "contact": "",
+            "email": "",
+            "address": "",
+            "assigned_doctor": "",
+            "status": "Outpatient"
+        },
+        "1": {
+            "patient_id": 1,
+            "name": "Parthi",
+            "age": 32,
+            "gender": "Male",
+            "blood_group": "",
+            "contact": "",
+            "email": "",
+            "address": "",
+            "assigned_doctor": "",
+            "status": "Outpatient"
+        },
+        "103": {
+            "patient_id": 103,
+            "name": "Sam",
+            "age": 32,
+            "gender": "Male",
+            "blood_group": "",
+            "contact": "",
+            "email": "",
+            "address": "",
+            "assigned_doctor": "",
+            "status": "Outpatient"
+        }
+    },
+    "doctors": {
+        "1": {
+            "doctor_id": 1,
+            "name": "Arun",
+            "dept_name": null,
+            "specialization": "",
+            "experience": 0,
+            "qualification": "",
+            "contact": "",
+            "email": ""
+        },
+        "2": {
+            "doctor_id": 2,
+            "name": "Meena",
+            "dept_name": null,
+            "specialization": "",
+            "experience": 0,
+            "qualification": "",
+            "contact": "",
+            "email": ""
+        },
+        "101": {
+            "doctor_id": 101,
+            "name": "Nithish Kumar T",
+            "dept_name": null,
+            "specialization": "",
+            "experience": 0,
+            "qualification": "",
+            "contact": "",
+            "email": ""
+        },
+        "112": {
+            "doctor_id": 112,
+            "name": "Dr. Arjun",
+            "dept_name": null,
+            "specialization": "",
+            "experience": 0,
+            "qualification": "",
+            "contact": "",
+            "email": ""
+        }
+    },
+    "departments": {
+        "Cardiology": {
+            "name": "Cardiology",
+            "head": "",
+            "total_beds": 0,
+            "contact": "",
+            "doctors": [
+                1
+            ]
+        },
+        "Neurology": {
+            "name": "Neurology",
+            "head": "",
+            "total_beds": 0,
+            "contact": "",
+            "doctors": [
+                2
+            ]
+        },
+        "ENT": {
+            "name": "ENT",
+            "head": "",
+            "total_beds": 0,
+            "contact": "",
+            "doctors": [
+                112
+            ]
+        },
+        "ENt": {
+            "name": "ENt",
+            "head": "",
+            "total_beds": 0,
+            "contact": "",
+            "doctors": [
+                101
+            ]
+        }
+    },
+    "appointments": {
+        "1": {
+            "patient_id": 101,
+            "doctor_id": 1,
+            "date": "2026-04-10",
+            "time": "",
+            "app_type": "Consultation",
+            "status": "completed"
+        },
+        "1234": {
+            "patient_id": 1,
+            "doctor_id": 101,
+            "date": "2026-04-06",
+            "time": "",
+            "app_type": "Consultation",
+            "status": "cancelled"
+        },
+        "123": {
+            "patient_id": 103,
+            "doctor_id": 112,
+            "date": "2026-04-06",
+            "time": "",
+            "app_type": "Consultation",
+            "status": "cancelled"
+        }
+    }
+}
